@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Application.Dummy/Application.Dummy.csproj" Id="c3894df9-f508-479d-b549-10438fb7bec5" />
+  <Project Path="Domain.Dummy/Domain.Dummy.csproj" Id="cef680e4-dc73-4606-ac8f-088479815bdd" />
+  <Project Path="Dummy.Api/Dummy.Api.csproj" />
+  <Project Path="Infrastracture.Dummy/Infrastracture.Dummy.csproj" Id="ea51ab79-ab0c-420e-91e0-71473e60f99d" />
+</Solution>
